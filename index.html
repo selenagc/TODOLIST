@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto TODO List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>PROYECTO TODO LIST</h1>
+
+    <!-- Sección Tareas -->
+    <section class="todo-section">
+      <h2>Tareas</h2>
+      <div class="form">
+        <input type="text" id="task-title" placeholder="Título de la tarea">
+        <textarea id="task-desc" placeholder="Descripción de la tarea"></textarea>
+        <button class="btn btn-add" id="add-task">Add task</button>
+      </div>
+      <ul class="list" id="task-list">
+        <!-- Aquí van las tareas -->
+      </ul>
+    </section>
+  </div>
+
+  <!-- Importamos el JS -->
+  <script src="app.js"></script>
+</body>
+</html>
